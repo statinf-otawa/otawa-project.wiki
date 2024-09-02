@@ -2,6 +2,8 @@
 
 # OTAWA
 
+[[Supported architectures]]
+
 ## Publish the Docker image
 
 This is a developer's guide to deploy this project to the GitHub Container Registry. See https://github.com/orgs/statinf-otawa/packages?repo_name=otawa-project.
