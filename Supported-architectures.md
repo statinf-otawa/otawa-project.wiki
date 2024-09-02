@@ -1,7 +1,7 @@
 # Supported architectures
 **Caution**: ISA support may be partial and limited to a subset of instructions most fit to embedded systems applications. For example, some float or vector instructions may not be supported.
 
-Here is an updated list of architectures currently supported by RocqStat™
+Here is an updated list of architectures currently supported by RocqStat™:
 
 - ARMv7-M 
   - ARM Cortex M3odi
